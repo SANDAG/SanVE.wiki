@@ -23,5 +23,5 @@
 </details>
 
 ## Appendices
-* [SanVE Geography Definitions](geography-definitions)
-* [SanVE Input File Generation](input-generation)
+* [SanVE Geography Definitions](sanve-geography-definitions)
+* [SanVE Input File Generation](sanve-input-file-generation)
