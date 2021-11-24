@@ -1,0 +1,27 @@
+## User Guide
+
+<details open>
+	<summary>SanVE</summary>
+	<ul>
+		<li><a href="home">Model Overview</a></li>
+		<li>Model Setup</li>
+			<ul>
+				<li><a href="computing-environment">Computing Environment</a></li>
+				<li><a href="setup-and-configuration">Setup and Configuration</a></li>
+				<li><a href="build">Build</li>
+				<li><a href="scenario-directory">Scenario Directory</li>
+			</ul>
+		<li><a href="run-the-model">Run the Model</a></li>
+		<li>Data Dictionary</li>
+			<ul>
+				<li><a href="definition-files">Definition Files</a></li>
+				<li><a href="input-files">Input Files</a></li>
+				<li><a href="output-files">Output Files</a></li>
+			</ul>
+</li>
+	</ul>
+</details>
+
+## Appendices
+* [SanVE Geography Definitions](geography-definitions)
+* [SanVE Input File Generation](input-generation)
