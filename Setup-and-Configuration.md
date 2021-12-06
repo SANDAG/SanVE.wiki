@@ -9,7 +9,7 @@ ACS PUMS files have state-level Census 2000 data containing individual records o
 ## Workflow
 
 - Download California PUMS5 data from the [ACS website](https://www.census.gov/data/datasets/2000/dec/microdata.html)
-- Process Raw PUMS5 using `Process_2000_PUMS.R`. The location filter in this R script can be used to subset the PUMS5 to San Diego County using SuperPUMA code.
+- Process Raw PUMS5 using [Process_2000_PUMS.R](https://github.com/gregorbj/Process_2000_PUMS/blob/master/Process_2000_PUMS.R). The location filter in this R script can be used to subset the PUMS5 to San Diego County using SuperPUMA code.
   - San Diego SuperPUMA code: (\"06701\",\"06702\",\"06703\",\"06704\",\"06705\")
 ![](wiki_images/pums5_r_process.png)
 - After running the script, `pums_households.csv` and `pums_persons.csv` will be created. These files will be used to create the San Diego version of the `Hh_Df` file.
