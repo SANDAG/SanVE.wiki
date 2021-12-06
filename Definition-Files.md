@@ -16,7 +16,7 @@
 		<tr>
 			<td>
 				<p>
-          <a href="run_parameters">run_parameters.json</a>
+          <a href="#run_parameters">run_parameters.json</a>
         </p>
 			</td>
 			<td>
@@ -29,7 +29,7 @@
 		<tr>
 			<td>
 				<p>
-          <a href="model_parameters">model_parameters.json</a>
+          <a href="#model_parameters">model_parameters.json</a>
         </p>
 			</td>
 			<td>
@@ -42,7 +42,7 @@
 		<tr>
 			<td>
 				<p>
-          <a href="deflators">deflators.csv</a>
+          <a href="#deflators">deflators.csv</a>
         </p>
 			</td>
 			<td>
@@ -55,7 +55,7 @@
 		<tr>
 			<td>
 				<p>
-          <a href="geo">geo.csv</a>
+          <a href="#geo">geo.csv</a>
         </p>
 			</td>
 			<td>
@@ -68,7 +68,7 @@
 		<tr>
 			<td>
 				<p>
-          <a href="units">units.csv</a>
+          <a href="#units">units.csv</a>
         </p>
 			</td>
 			<td>
