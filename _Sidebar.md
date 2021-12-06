@@ -12,7 +12,7 @@
 				<li><a href="scenario-directory">Scenario Directory</li>
 			</ul>
 		<li><a href="run-the-model">Run the Model</a></li>
-		<li>Data Dictionary</li>
+		<li><a href="data-dictionary">Data Dictionary</a></li>
 			<ul>
 				<li><a href="definition-files">Definition Files</a></li>
 				<li><a href="input-files">Input Files</a></li>
