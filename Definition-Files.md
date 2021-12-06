@@ -379,7 +379,7 @@ as follows:
 <a id="geo"></a>
 ### `geo.csv`
 
-A more detailed description of this file and its structure, as used by SDRSPM, can be found [here]().
+A more detailed description of this file and its structure, as used by SDRSPM, can be found [here]()*.
 
 <table>
 	<tbody>
