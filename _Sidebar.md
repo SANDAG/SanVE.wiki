@@ -8,7 +8,7 @@
 			<ul>
 				<li><a href="computing-environment">Computing Environment</a></li>
 				<li><a href="setup-and-configuration">Setup and Configuration</a></li>
-				<li><a href="build-model">Build-Model</li>
+				<li><a href="build-model">Build Model</li>
 				<li><a href="scenario-directory">Scenario Directory</li>
 			</ul>
 		<li><a href="run-the-model">Run the Model</a></li>
