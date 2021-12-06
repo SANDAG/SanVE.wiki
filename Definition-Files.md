@@ -122,7 +122,7 @@ A more detailed description of the file can be found [here](https://github.com/
 ### `model_parameters.json`
 
 A more detailed description of the file and its structure can be
-found [here](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#61-model-directory-structure).
+found [here](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#61-model-directory-structure). The format of this file is as follows:
 
 ```json
 
