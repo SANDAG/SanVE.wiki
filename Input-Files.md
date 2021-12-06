@@ -2,10 +2,10 @@ The following table contains brief descriptions of the input files required to e
 
 Input Files Contents:
 
-- Azone
-- Bzone
-- Marea
-- Region
+- <a href="#azone">Azone</a>
+- <a href="#bzone">Bzone</a>
+- <a href="#marea">Marea</a>
+- <a href="#region">Region</a>
 
 <table>
 	<tbody>
@@ -25,7 +25,7 @@ Input Files Contents:
 		</tr>
 		<tr>
 			<td>
-				<p><strong>Azone</strong></p>
+				<p><a id="azone"><strong>Azone</strong></a></p>
 			</td>
 		</tr>
 		<tr>
@@ -259,7 +259,7 @@ Input Files Contents:
 		</tr>
 		<tr>
 			<td>
-				<p><strong>Bzone</strong></p>
+				<p><a id="bzone"><strong>Bzone</strong></a></p>
 			</td>
 		</tr>
 		<tr>
@@ -432,7 +432,7 @@ Input Files Contents:
 		</tr>
 		<tr>
 			<td>
-				<p><strong>Marea</strong></p>
+				<p><a id="marea"><strong>Marea</strong></a></p>
 			</td>
 		</tr>
 		<tr>
@@ -591,7 +591,7 @@ Input Files Contents:
 		</tr>
 		<tr>
 			<td>
-				<p><strong>Region</strong></p>
+				<p><a id="region"><strong>Region</strong></a></p>
 			</td>
 		</tr>
 		<tr>
