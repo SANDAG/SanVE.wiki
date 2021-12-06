@@ -1,13 +1,13 @@
 Output Files Contents: 
 
-- <a href="module_1">1. Household Modules – VESimHouseholds package</a>
-- <a href="module_2">2. Land Use Modules – VELandUse package</a>
-- <a href="module_3">3. Transport Supply Modules – VETransportSupply package</a>
-- <a href="module_4">4. Household Vehilce Modules – VEHouseholdVehicles package</a>
-- <a href="module_5">5. Household Travel Modules – VEHouseholdTravel package</a>
-- <a href="module_6">6. Powertrain and Fuel Modules – VEPowertrainsAndFuels package</a>
-- <a href="module_7">7. Travel Performance – VETravelPerformance package</a>
-- <a href="module_8">8. Heavy Vehicle Emissions – VETravelPerformance*</a>
+- <a href="#module_1">1. Household Modules – VESimHouseholds package</a>
+- <a href="#module_2">2. Land Use Modules – VELandUse package</a>
+- <a href="#module_3">3. Transport Supply Modules – VETransportSupply package</a>
+- <a href="#module_4">4. Household Vehilce Modules – VEHouseholdVehicles package</a>
+- <a href="#module_5">5. Household Travel Modules – VEHouseholdTravel package</a>
+- <a href="#module_6">6. Powertrain and Fuel Modules – VEPowertrainsAndFuels package</a>
+- <a href="#module_7">7. Travel Performance – VETravelPerformance package</a>
+- <a href="#module_8">8. Heavy Vehicle Emissions – VETravelPerformance*</a>
 
 <table>
 	<tbody>
@@ -20,7 +20,7 @@ Output Files Contents:
 			<td>GROUP</td>
 		</tr>
 		<tr>
-			<td><a id='module_1'>1. Household Modules. - VESimHouseholds package</a></td>
+			<td colspan="6"><a id='module_1'>1. Household Modules. - VESimHouseholds package</a></td>
 		</tr>
 		<tr>
 			<td>1.1 Create Households</td>
@@ -211,7 +211,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_2'>2. Land Use Modules - VELandUse package</a></td>
+			<td colspan="6"><a id='module_2'>2. Land Use Modules - VELandUse package</a></td>
 		</tr>
 		<tr>
 			<td>2.1 PredictHousing Module</td>
@@ -606,7 +606,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_3'>3. Transport Supply Modules – VETransportSupply package</a></td>
+			<td colspan="6"><a id='module_3'>3. Transport Supply Modules – VETransportSupply package</a></td>
 		</tr>
 		<tr>
 			<td>3.1 AssignTransitService</td>
@@ -655,7 +655,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_4'>4. Household Vehilce Modules – VEHouseholdVehicles package</a></td>
+			<td colspan="6"><a id='module_4'>4. Household Vehilce Modules – VEHouseholdVehicles package</a></td>
 		</tr>
 		<tr>
 			<td>4.1 AssignDrivers</td>
@@ -943,7 +943,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_5'>5. Household Travel Modules – VEHouseholdTravel package</a></td>
+			<td colspan="6"><a id='module_5'>5. Household Travel Modules – VEHouseholdTravel package</a></td>
 		</tr>
 		<tr>
 			<td>5.1 Calculate Household Daily Vehicle Miles Traveled</td>
@@ -1054,7 +1054,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_6'>6. Powertrain and Fuel Modules – VEPowertrainsAndFuels package</a></td>
+			<td colspan="6"><a id='module_6'>6. Powertrain and Fuel Modules – VEPowertrainsAndFuels package</a></td>
 		</tr>
 		<tr>
 			<td>6.1 Calculate Carbon Intensity</td>
@@ -1239,7 +1239,7 @@ Output Files Contents:
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td><a id='module_7'>7. Travel Performance – VETravelPerformance package</a></td>
+			<td colspan="6"><a id='module_7'>7. Travel Performance – VETravelPerformance package</a></td>
 		</tr>
 		<tr>
 			<td>7.1 Calculate Road VMT</td>
