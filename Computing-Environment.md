@@ -14,6 +14,10 @@ Users are encouraged to also install [RStudio](https://www.rstudio.com/product
 
 ### RTools40
 
+Install [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (a version compatible with RTools40, and with the version of R you're using)
+
+### Git
+
 Install [Git for Windows](https://gitforwindows.org/) or for the operating system specific to your machine.
 
 <a href="#top">Go To Top</a>
