@@ -1,5 +1,4 @@
 Once VisionEval and VERSPM are installed, a directory with sample data will be available at `../models/VERSPM/`.
-
 - The VERSPM directory serves the dual purposes of providing sample data and serving as a template for local modification to other regions.
 - The `../models/VERSPM/` directory contains sample input files for the Rogue Valley region in Oregon. These inputs can be modified or replaced to investigate the impacts of policy changes or to model a different region.
 - The directory contains multiple files and subfolders:
