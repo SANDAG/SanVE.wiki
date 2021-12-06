@@ -24,7 +24,7 @@ Input Files Contents:
 			</td>
 		</tr>
 		<tr>
-			<td>
+			<td colspan="5">
 				<p><a id="azone"><strong>Azone</strong></a></p>
 			</td>
 		</tr>
@@ -258,7 +258,7 @@ Input Files Contents:
 			</td>
 		</tr>
 		<tr>
-			<td>
+			<td colspan="5">
 				<p><a id="bzone"><strong>Bzone</strong></a></p>
 			</td>
 		</tr>
@@ -431,7 +431,7 @@ Input Files Contents:
 			</td>
 		</tr>
 		<tr>
-			<td>
+			<td colspan="5">
 				<p><a id="marea"><strong>Marea</strong></a></p>
 			</td>
 		</tr>
@@ -590,7 +590,7 @@ Input Files Contents:
 			</td>
 		</tr>
 		<tr>
-			<td>
+			<td colspan="5">
 				<p><a id="region"><strong>Region</strong></a></p>
 			</td>
 		</tr>
