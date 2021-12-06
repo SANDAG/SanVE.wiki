@@ -1,3 +1,5 @@
+This section describes the software SANDAG uses to execute the model.
+
 ## Software
 
 The VERSPM and VisionEval framework are implemented in R, a statistical programming language and environment. Both R and VisionEval are open source and freely available.
