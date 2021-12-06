@@ -14,12 +14,12 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 <table>
 	<tbody>
 		<tr>
-			<td>NAME</td>
-			<td>TYPE</td>
-			<td>UNITS</td>
-			<td>DESCRIPTION</td>
-			<td>TABLE</td>
-			<td>GROUP</td>
+			<th>NAME</th>
+			<th>TYPE</th>
+			<th>UNITS</th>
+			<th>DESCRIPTION</th>
+			<th>TABLE</th>
+			<th>GROUP</th>
 		</tr>
 		<tr>
 			<td colspan="6"><a id='module_1'>1. Household Modules. - VESimHouseholds package</a></td>
@@ -48,7 +48,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>ID</td>
 			<td>Unique household ID</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -56,7 +56,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>ID</td>
 			<td>Azone ID</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -64,7 +64,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>ID</td>
 			<td>Marea ID</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -72,7 +72,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of persons</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -80,7 +80,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 0 to 14 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -88,7 +88,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 15 to 19 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -96,7 +96,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 20 to 29 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -104,7 +104,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 30 to 54 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -112,7 +112,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 55 to 64 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -120,7 +120,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Persons in 65 or older age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -128,7 +128,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>category</td>
 			<td>Coded household age composition (e.g. 2-1-0-2-0-0) or Grp for group quarters</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -139,7 +139,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Workers in 15 to 19 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -147,7 +147,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Workers in 20 to 29 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -155,7 +155,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Workers in 30 to 54 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -163,7 +163,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Workers in 55 to 64 year old age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -171,7 +171,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Workers in 65 or older age group</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -179,7 +179,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Total workers</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -198,7 +198,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>category</td>
 			<td>Household life cycle as defined by 2009 NHTS LIF_CYC variable</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -209,7 +209,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD.1999</td>
 			<td>Total annual household (non-qroup &amp; group quarters) income</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -223,7 +223,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>category</td>
 			<td>Type of dwelling unit in which the household resides (SF = single family, MF = multi-family, GQ = group quarters</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -231,7 +231,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>ID</td>
 			<td>ID of Bzone in which household resides</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -365,7 +365,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>category</td>
 			<td>Location type (Urban, Town, Rural) of the place where the household resides</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -373,7 +373,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>ID</td>
 			<td>Name of metropolitan area (Marea) that household is in or NA if none</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -515,7 +515,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>integer</td>
 			<td>binary</td>
 			<td>Flag identifying whether household is (1) or is not (0) in urban mixed-use neighborhood</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -526,7 +526,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>integer</td>
 			<td>parking spaces</td>
 			<td>Number of free parking spaces available to the household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -534,7 +534,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD</td>
 			<td>Daily cost for long-term parking (e.g. paid on monthly basis)</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -542,7 +542,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD</td>
 			<td>Daily cost for parking at shopping locations or other locations of paid parking not including work (not adjusted for number of vehicle trips)</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -577,7 +577,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>integer</td>
 			<td>binary</td>
 			<td>Identifies whether household is participant in travel demand management individualized marketing program (IMP): 1 = yes, 0 = no</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -585,7 +585,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>double</td>
 			<td>proportion</td>
 			<td>Proportional reduction in household DVMT due to participation in travel demand management programs</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -604,7 +604,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>character</td>
 			<td>category</td>
 			<td>Level of car service availability. High means access is competitive with household owned car. Low is not competitive.</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -667,7 +667,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers 15 to 19 years old</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -675,7 +675,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers 20 to 29 years old</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -683,7 +683,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers 30 to 54 years old</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -691,7 +691,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers 55 to 64 years old</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -699,7 +699,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers 65 or older</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -707,7 +707,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of drivers in household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -715,7 +715,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>people</td>
 			<td>PRSN</td>
 			<td>Number of people 15 year old or older in the household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -726,7 +726,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of automobiles and light trucks owned or leased by the household including high level car service vehicles available to driving-age persons</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -737,7 +737,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of light trucks (pickup, sport-utility vehicle, and van) owned or leased by household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -745,7 +745,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of automobiles (i.e. 4-tire passenger vehicles that are not light trucks) owned or leased by household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -842,7 +842,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>integer</td>
 			<td>binary</td>
 			<td>Identifies whether household has pay-as-you-drive insurance for vehicles: 1 = Yes, 0 = no</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -901,7 +901,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD</td>
 			<td>Annual vehicle ownership cost (depreciation, finance, insurance, taxes) savings in dollars resulting from substituting the use of car services for a household vehicle</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -909,7 +909,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD</td>
 			<td>Annual household vehicle ownership cost (depreciation, finance, insurance, taxes) savings in dollars</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -917,7 +917,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of automobiles and light trucks owned or leased by the household including high level car service vehicles available to driving-age persons</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -925,7 +925,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of light trucks (pickup, sport-utility vehicle, and van) owned or leased by household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -933,7 +933,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of automobiles (i.e. 4-tire passenger vehicles that are not light trucks) owned or leased by household</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -941,7 +941,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>vehicles</td>
 			<td>VEH</td>
 			<td>Number of high level service car service vehicles available to the household (difference between number of vehicles owned by the household and number of driving age persons for households having availability of high level car services</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -955,7 +955,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>MI/DAY</td>
 			<td>Average daily vehicle miles traveled by the household in autos or light trucks</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -990,7 +990,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of walk trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -998,7 +998,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of bicycle trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1006,7 +1006,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of public transit trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1017,7 +1017,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/DAY</td>
 			<td>Average number of vehicle trips per day by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1025,7 +1025,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>distance</td>
 			<td>MI</td>
 			<td>Average household vehicle trip length in miles</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1036,7 +1036,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>double</td>
 			<td>proportion</td>
 			<td>Proportion of household DVMT diverted to bicycling, electric bikes, or other 'low-speed' travel modes</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1044,7 +1044,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>distance</td>
 			<td>MI</td>
 			<td>Average length in miles of vehicle trips diverted to bicycling, electric bikes, or other 'low-speed' travel modes</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1052,7 +1052,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>double</td>
 			<td>proportion</td>
 			<td>Proportion of household DVMT in single-occupant vehicle trips</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1467,7 +1467,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>double</td>
 			<td>proportion</td>
 			<td>Proportion of household DVMT traveled on urban roads in the marea where the household resides</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1956,7 +1956,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>integer</td>
 			<td>binary</td>
 			<td>Flag identifying whether drivers in household are eco-drivers</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1967,7 +1967,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD.2010</td>
 			<td>Average out-of-pocket cost in dollars per mile of vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1975,7 +1975,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD.2010</td>
 			<td>Average cost in dollars of the social and environmental impacts per mile of vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1983,7 +1983,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>currency</td>
 			<td>USD.2010</td>
 			<td>Average road use taxes in dollars collected per mile of vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -1999,7 +1999,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>GGE/MI</td>
 			<td>Average gasoline equivalent gallons per mile of household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2007,7 +2007,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>KWH/MI</td>
 			<td>Average kilowatt-hours per mile of household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2015,7 +2015,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>GM/MI</td>
 			<td>Average grams of carbon-dioxide equivalents produced per mile of household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2026,7 +2026,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>MI/DAY</td>
 			<td>Average daily vehicle miles traveled by the household in autos or light trucks</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2058,7 +2058,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>GGE/DAY</td>
 			<td>Gasoline equivalent gallons consumed per day by household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2066,7 +2066,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>KWH/DAY</td>
 			<td>Kilowatt-hours consumed per day by household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2074,7 +2074,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>GM/DAY</td>
 			<td>Grams of carbon-dioxide equivalents produced per day by household vehicle travel</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2082,7 +2082,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of walk trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2090,7 +2090,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of bicycle trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2098,7 +2098,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/YR</td>
 			<td>Average number of public transit trips per year by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
@@ -2106,7 +2106,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>compound</td>
 			<td>TRIP/DAY</td>
 			<td>Average number of vehicle trips per day by household members</td>
-			<td>Household</td>
+			<td>HH</td>
 			<td>Year</td>
 		</tr>
 		<tr>
