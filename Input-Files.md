@@ -1,6 +1,6 @@
 The following table contains brief descriptions of the input files required to execute the SDRSPM. Click on the file names for details on all variables within each input file. Navigate to Input Files Data Dictionary to browse through all input files and their respective attribute details. Detailed information can be found [here]()*.
 
-Input Files Contents:
+### Input Files Contents
 
 - <a href="#azone">Azone</a>
 - <a href="#bzone">Bzone</a>
