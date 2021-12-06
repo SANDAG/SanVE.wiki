@@ -10,18 +10,18 @@ The following table contains brief descriptions of the input files required to e
 <table>
 	<tbody>
 		<tr>
-			<td>
+			<th>
 				<p>File Name</p>
-			</td>
-			<td>
+			</th>
+			<th>
 				<p>Purpose</p>
-			</td>
-			<td>
-				File Type</p>
-			</td>
-			<td>
-				Prepared By</p>
-			</td>
+			</th>
+			<th>
+				<p>File Type</p>
+			</th>
+			<th>
+				<p>Prepared By</p>
+			</th>
 		</tr>
 		<tr>
 			<td colspan="5">
