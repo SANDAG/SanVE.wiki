@@ -379,8 +379,6 @@ as follows:
 <a id="geo"></a>
 ### `geo.csv`
 
-A more detailed description of this file and its structure, as used by SDRSPM, can be found [here]()*.
-
 <table>
 	<tbody>
 		<tr>
@@ -548,7 +546,7 @@ follows:
 	</tbody>
 </table>
 
-A more detailed description of this file and its structure as used by SanVE can be found [here]()*. 
+A more detailed description of this file and its structure, as used by SDRSPM, can be found [here]()*.
 
 <a href="#top">Go To Top</a>
 
