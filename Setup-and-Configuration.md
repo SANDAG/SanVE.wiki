@@ -1,6 +1,6 @@
 To develop VisionEval scenarios and apply the models, you first need a runtime version. You can construct a runtime version by cloning the [SanVE](https://github.com/SANDAG/SanVE.git) repository to your local machine. The next step of the build process can then proceed after setting up the following build-in data.
 
-## PUMS (land use)
+## PUMS
 
 ACS PUMS files have state-level Census 2000 data containing individual records of the characteristics for **a 5 percent** sample of people and housing units. The PUMS files contain geographic units known as super-Public Use Microdata Areas (super-PUMAs) and Public Use Microdata Areas (PUMAs). Each super-PUMA contains a minimum population of 400,000 and each PUMA contains a minimum population threshold of 100,000. Geographic equivalency files that show the relationship between the PUMA and standard Census 2000 geographic concepts (e.g., counties, etc.) are included.
 
