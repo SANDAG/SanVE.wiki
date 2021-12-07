@@ -2185,7 +2185,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td>ComSvcAveUrbanAutoCO2eRate</td>
+			<td><h5>ComSvcAveUrbanAutoCO2eRate</h5></td>
 			<td>compound</td>
 			<td>GM/MI</td>
 			<td>Average amount of carbon-dioxide equivalents produced by commercial service automobiles per mile of travel on urbanized area roadways in grams per mile</td>
@@ -2193,7 +2193,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>Year</td>
 		</tr>
 		<tr>
-			<td>ComSvcAveUrbanLtTrkCO2eRate</td>
+			<td><h5>ComSvcAveUrbanLtTrkCO2eRate</h5></td>
 			<td>compound</td>
 			<td>GM/MI</td>
 			<td>Average amount of carbon-dioxide equivalents produced by commercial service light trucks per mile of travel on urbanized area roadways in grams per mile</td>
