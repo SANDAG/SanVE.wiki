@@ -424,7 +424,7 @@ as follows:
 	</tbody>
 </table>
 
-[**Azone**](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography), [**Bzone**](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography),
+*[**Azone**](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography), [**Bzone**](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography),
 and [**Marea**](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography) should
 remain consistent with the input data. The format of the file is as
 follows:
