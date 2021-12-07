@@ -1327,7 +1327,7 @@ The table below contains brief descriptions of the output files from the SDRSPM.
 			<td>Global</td>
 		</tr>
 		<tr>
-			<td>ComSvcDvmtPopulationFactor</td>
+			<td><h5>ComSvcDvmtPopulationFactor</h5></td>
 			<td>compound</td>
 			<td>MI/PRSN</td>
 			<td>Ratio of base year commercial service vehicle DVMT to population</td>
