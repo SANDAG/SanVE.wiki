@@ -1,4 +1,6 @@
-The SDRSPM geography definitions in SDRSPM follows that of the [VERSPM model system](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography):
+The VERSPM model system supports the simulation of one or more geographic levels. This enables modules to be shared across models that operate at different scales. Geographical relationships for a model are described in the `geography.csv` file contained within the `defs` directory. This file tabulates the names of each geographic unit (except for Region) and the relationships between them. This file only allows for one-to-one relationships between Azone and Bzone; each row contains a unique relationship. When a unit of geography is not explicitly defined (i.e., it will be simulated), "NA" values are placed in the table. 
+
+The SDRSPM geography definitions follow that of the [VERSPM model system](https://github.com/visioneval/VisionEval/blob/master/api/model_system_design.md#62-model-geography):
 
 - **Region**
 

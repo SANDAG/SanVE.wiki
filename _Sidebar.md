@@ -23,6 +23,6 @@
 </details>
 
 ## Appendices
-* [SanVE Geography Definitions](sdrspm-geography-definitions)
+* [SDRSPM Geography Definitions](sdrspm-geography-definitions)
 * [National Household Travel Survey](national-household-travel-survey)
 * [SanVE Input File Generation](sanve-input-file-generation)
