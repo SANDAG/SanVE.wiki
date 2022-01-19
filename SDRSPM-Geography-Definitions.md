@@ -14,7 +14,7 @@ The SDRSPM geography definitions follow that of the [VERSPM model system](https:
 
 	Bzones are subdivisions of Azones that are similar in size to Census Block Groups. SDRSPM uses SANDAG Traffic Analysis Zone (TAZ) as Bzones.
 
-	Bzones are used to represent neighborhood characteristics and policies that may vary by neighborhood. For example in the RSPM
+	Bzones are used to represent neighborhood characteristics and policies that may vary by neighborhood. For example in the RSPM:
   - District population density is a variable used in several submodels;
   - An inventory of housing units by type and district is used as a land use input; and,
   - Carsharing inputs are specified by district.
